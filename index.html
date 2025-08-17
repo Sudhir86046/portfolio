@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>vCard - Personal Portfolio</title>
+
+  <link rel="shortcut icon" href="\assets\image\logo.webp" type="image/x-icon">
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <main>
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/image/sudhirtiwari02.jpg" alt="Sudhir Tiwari" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Sudhir Tiwari">Sudhir Kumar Tiwari</h1>
+
+          <p class="title">C++ DSA Enthusiast | Web Developer | 
+            MySQL| Problem Solver @LeetCode | Basic Paython</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+
+              <a href="mailto:sudhirtiwari2026@gmail.com" class="contact-link">sudhirtiwari2026@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+
+              <a href="tel:+12133522795" class="contact-link">+91-8604677291</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Birthday</p>
+
+              <time datetime="2006-03-29">March 26, 2006</time>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+
+              <address>Lucknow, Uttar Pradesh, IND</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+    <div class="main-content">
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link  active" data-nav-link>About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Portfolio</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>certificates</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contact</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+             Hi, I’m Sudhir Kumar Tiwari – a passionate and results-driven software developer specializing in web development, database management, and competitive programming.
+I love building responsive, user-friendly applications using HTML, CSS, JavaScript, React.js, and MySQL, and I’m skilled in C++ data structures and algorithms for solving complex problems efficiently.
+With hands-on project experience like a Bank Management System in C++ and industrial training in full-stack development, I’m eager to bring creativity, precision, and innovation to real-world projects.
+          </p>
+
+          <p>
+             Fresher.
+          </p>
+        </section>
+
+
+        <!--
+          - service
+        -->
+<!-- SERVICES -->
+<section class="service">
+
+  <h3 class="h3 service-title">What I'm doing</h3>
+
+  <ul class="service-list">
+
+    <li class="service-item">
+      <div class="service-icon-box">
+        <img src="./assets/image/web image.jpg" alt="Web development icon" width="40">
+      </div>
+      <div class="service-content-box">
+        <h4 class="h4 service-item-title">Web development</h4>
+        <p class="service-item-text">
+          High-quality development of sites at the professional level.
+        </p>
+      </div>
+    </li>
+
+    <li class="service-item">
+      <div class="service-icon-box">
+        <img src="./assets/image/photography.1.jpg" alt="camera icon" width="40">
+      </div>
+      <div class="service-content-box">
+        <h4 class="h4 service-item-title">Photography</h4>
+        <p class="service-item-text">
+          I make high-quality photos of any category at a professional level.
+        </p>
+      </div>
+    </li>
+
+    <li class="service-item">
+      <div class="service-icon-box">
+        <img src="./assets/image/c++back.webp" alt="c++ backend icon" width="40">
+      </div>
+      <div class="service-content-box">
+        <h4 class="h4 service-item-title">Backend developer (C++)</h4>
+        <p class="service-item-text">
+          A programming language for building software.
+        </p>
+      </div>
+    </li>
+
+  </ul>
+
+</section>
+
+
+<!-- TESTIMONIALS / PHOTOGRAPHY -->
+<section class="photography">
+
+  <h3 class="h3 testimonials-title">Photography</h3>
+
+  <ul class="testimonials-list has-scrollbar">
+
+    <li class="testimonials-item" data-testimonials-item>
+      <div class="content-card">
+
+        <figure class="testimonials-avatar-box">
+          <img src="./assets/image/image1.jpg" alt="Natural view" width="120" data-testimonials-avatar>
+        </figure>
+
+        <h4 class="h4 testimonials-item-title" data-testimonials-title>Natural view</h4>
+
+        <div class="testimonials-text" data-testimonials-text>
+          <p>
+            "Har subah ka paighaam, pahaadon ki goonj mein,
+            Rishikesh ke har rang, sukoon ke choon mein." 🌿☁️
+          </p>
+        </div>
+
+      </div>
+    </li>
+
+    <li class="testimonials-item" data-testimonials-item>
+      <div class="content-card">
+
+        <figure class="testimonials-avatar-box">
+          <img src="./assets/image/image13.jpg" alt="Ropeway" width="60" data-testimonials-avatar>
+        </figure>
+
+        <h4 class="h4 testimonials-item-title" data-testimonials-title>Ropeway in Rishikesh</h4>
+
+        <div class="testimonials-text" data-testimonials-text>
+          <p>
+            "Udaan hawaon mein, pahaadon ka saath,
+            Ropeway le chala, sukoon ki baat.
+            Neeche hariyali, upar khula aasman,
+            Yeh safar hai ya sapnon ka imaan." 🌿🚡
+          </p>
+        </div>
+
+      </div>
+    </li>
+
+    <li class="testimonials-item" data-testimonials-item>
+      <div class="content-card">
+
+        <figure class="testimonials-avatar-box">
+          <img src="./assets/image/image15.jpg" alt="River & Sky" width="60" data-testimonials-avatar>
+        </figure>
+
+        <h4 class="h4 testimonials-item-title" data-testimonials-title>River & Sky</h4>
+
+        <div class="testimonials-text" data-testimonials-text>
+          <p>
+            "Whispers of the mountains, painted in green… Rishikesh, where peace feels like a dream." 🌄💚
+          </p>
+        </div>
+
+      </div>
+    </li>
+
+  </ul>
+
+</section>
+
+
+<!-- MODAL STRUCTURE (needed for JS to work) -->
+<div class="modal-container" data-modal-container>
+  <div class="overlay" data-overlay></div>
+  <div class="modal">
+    <button class="modal-close-btn" data-modal-close-btn>✖</button>
+    <img src="" alt="" data-modal-img>
+    <h4 data-modal-title></h4>
+    <p data-modal-text></p>
+  </div>
+</div>
+
+ 
+<!--
+- clients
+-->
+
+        <section class="projects">
+
+          <h3 class="h3 project-title">projects</h3>
+
+          <ul class="projects-list has-scrollbar">
+
+           <li class="projects-item" style="display: flex; align-items: center; gap: 16px;">
+           <a href="#">
+           <img src="./assets/image/c++ projects.webp" alt="project logo" style="width: 100px; height: auto;">
+           </a>
+           <a href="https://github.com/Sudhir86046/coding-c--" target="_blank">github</a>
+           </li>
+  
+           <li class="projects-item" style="display: flex; align-items: center; gap: 16px;">
+           <a href="#">
+           <img src="./assets/image/htmlimage.jpg" alt="client logo" style="width: 100px; height: auto;">
+           </a>
+           <a href="https://github.com/Sudhir86046/map-IND" target="_blank">github</a>
+           </li>
+
+           <li class="projects-item" style="display: flex; align-items: center; gap: 16px;">
+           <a href="#">
+           <img src="./assets/image/css.webp" alt="client logo" style="width: 100px; height: auto;">
+           </a>
+           <a href="https://github.com/Sudhir86046/mantra-clone" target="_blank">github</a>
+           </li>
+          
+            <li class="projects-item" style="display: flex; align-items: center; gap: 16px;">
+           <a href="#">
+           <img src="./assets/image/githubkjjhhtt.png" alt="client logo" style="width: 100px; height: auto;">
+           </a>
+           <a href="https://github.com/Sudhir86046?tab=repositories" target="_blank">github-link</a>
+           </li>
+          </ul>
+
+        </section>
+
+      </article>
+
+ 
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">BABU BANARASI DAS ENGINEERING COLLEGE LUCKNOW </h4>
+
+              <span>2022 — 2026 </span>
+
+              <p class="timeline-text">
+                 Bachelor of Engineering (B.E) in Computer Science & Engineering
+                 Current Average SGPA: 6.07 
+                 Participated in tech fests, group projects,and seminars to enhance technical and team collaboration skills
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Lilawati Devi Science Intermediate College, U.P. Board  Kushinagar</h4>
+
+              <span>2018 — 2022</span>
+
+              <p class="timeline-text">
+                 Intermediate (10+2)  Science Stream
+                 Secured 71% overall in Physics, Chemistry, and Mathematics stream 
+                  Gained foundational knowledge in core scientific and mathematical principles 
+                  Participated in school-level academic events and science exhibitions
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">ilawati Devi Science Intermediate College, U.P. Board</h4>
+
+              <span>2018 — 2020</span>
+
+              <p class="timeline-text">
+                Matriculation (10th)  U.P. Board
+                Achieved 76.5% overall in major subjects including Science, Mathematics, and English 
+                Demonstrated consistency and dedication through disciplined academic performance 
+                Actively participated in school-level quizzes, science fairs, and extracurricular activities 
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">fresher</h3>
+          
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">My skills</h3>
+
+          <ul class="skills-list content-card">
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">HTML, CSS, JAVASCRIPT REACT.JS</h5>
+                <data value="65">65%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 65%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">C++,OPERATING SYSTEM,DSA</h5>
+                <data value="75">75%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 75%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">MySQL, DBMS</h5>
+                <data value="70">70%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 70%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">BASIC PYTHON,PHOTOGRAPHY</h5>
+                <data value="50">50%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 50%;"></div>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #PORTFOLIO
+      -->
+
+      <article class="portfolio" data-page="portfolio">
+
+        <header>
+          <h2 class="h2 article-title">Portfolio</h2>
+        </header>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+
+            <li class="filter-item">
+              <button class="active" data-filter-btn>All</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>c++</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>photography</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Web development</button>
+            </li>
+
+          </ul>
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select>
+
+              <div class="select-value" data-selecct-value>Select category</div>
+
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+
+            </button>
+
+            <ul class="select-list">
+
+              <li class="select-item">
+                <button data-select-item>All</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>c++</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>photography</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Web development</button>
+              </li>
+
+            </ul>
+
+          </div>
+
+          <ul class="project-list">
+
+            <li class="project-item  active" data-filter-item data-category="web development">
+              <a href="#">
+
+                <figure class="project-img">
+                  
+                <img src="./assets/image/BBDEC01.webp" alt="COLLEGE" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">FRESHER</h3>
+
+                <p class="project-category">Web development</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="photography">
+              <a href="#">
+
+                <figure class="project-img">
+                <img src="./assets/image/waterfall12.png" alt="MY SELF" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">FRESHER</h3>
+
+                <p class="project-category">photography</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="c++">
+              <a href="#">
+
+                <figure class="project-img">
+                <img src="./assets/image/BBDEC02.webp" alt="COLLEGE" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">FRESHER</h3>
+
+                <p class="project-category">c++</p>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+       <!--
+  - #CERTIFICATES
+-->
+
+<article class="certificates" data-page="certificates">
+
+  <header>
+    <h2 class="h2 article-title">Certificates</h2>
+  </header>
+
+  <section class="certificates-posts">
+
+    <ul class="certificates">
+
+      <li class="certificates-post-item" data-certificates-item>
+        <a href="#">
+          <figure class="certificates-banner-box">
+            <img src="./assets/image/college event.png" 
+                 alt="geeksforgeeks" 
+                 loading="lazy" 
+                 data-certificates-img>
+          </figure>
+
+          <div class="certificates-content">
+            <div class="certificates-meta">
+              <p class="certificates-category">design</p>
+              <span class="dot"></span>
+              <time datetime="2023-03-23">march 23, 2023</time>
+            </div>
+
+            <h3 class="h3 certificates-item-title" data-certificates-title>geeksforgeeks</h3>
+
+            <p class="certificates-text" data-certificates-text>
+              🎉 Proud moment! Received my Certificate of Participation for the November Coding Contest 💻✨
+            </p>
+          </div>
+        </a>
+      </li>
+
+      <li class="certificates-post-item" data-certificates-item>
+        <a href="#">
+          <figure class="certificates-banner-box">
+            <img src="./assets/image/c++.png" 
+                 alt="c++ from apna college" 
+                 loading="lazy" 
+                 data-certificates-img>
+          </figure>
+
+          <div class="certificates-content">
+            <div class="certificates-meta">
+              <p class="certificates-category">c++</p>
+              <span class="dot"></span>
+              <time datetime="2024-10-23">oct 23, 2024</time>
+            </div>
+
+            <h3 class="h3 certificates-item-title" data-certificates-title>data structure & algorithms</h3>
+
+            <p class="certificates-text" data-certificates-text>
+              Excited to share that I have successfully completed my DSA with 
+              C++ from Apna College's Alpha Batch!
+            </p>
+          </div>
+        </a>
+      </li>
+
+      <li class="certificates-post-item" data-certificates-item>
+        <a href="#">
+          <figure class="certificates-banner-box">
+            <img src="./assets/image/training.png" 
+                 alt="training" 
+                 loading="lazy" 
+                 data-certificates-img>
+          </figure>
+
+          <div class="certificates-content">
+            <div class="certificates-meta">
+              <p class="certificates-category">design</p>
+              <span class="dot"></span>
+              <time datetime="2023-12-21">dec 21, 2023</time>
+            </div>
+
+            <h3 class="h3 certificates-item-title" data-certificates-title>training</h3>
+
+            <p class="certificates-text" data-certificates-text>
+              I am glad to share that I have successfully completed Internship in web development from InternsElite.
+            </p>
+          </div>
+        </a>
+      </li>
+
+      <li class="certificates-post-item" data-certificates-item>
+        <a href="#">
+          <figure class="certificates-banner-box">
+            <img src="./assets/image/hplife.png" 
+                 alt="data science & analytics" 
+                 loading="lazy" 
+                 data-certificates-img>
+          </figure>
+
+          <div class="certificates-content">
+            <div class="certificates-meta">
+              <p class="certificates-category">data science & analytics</p>
+              <span class="dot"></span>
+              <time datetime="2024-09-30">sep 30, 2024</time>
+            </div>
+
+            <h3 class="h3 certificates-item-title" data-certificates-title>data science & analytics (hp life)</h3>
+
+            <p class="certificates-text" data-certificates-text>
+              recently discovered HP LIFE, a fantastic platform offering a variety of FREE courses that are not only engaging but also super easy to understand!
+            </p>
+          </div>
+        </a>
+      </li>
+
+      <li class="certificates-post-item" data-certificates-item>
+        <a href="#">
+          <figure class="certificates-banner-box">
+            <img src="./assets/image/dsaps.png" 
+                 alt="problem solving" 
+                 loading="lazy" 
+                 data-certificates-img>
+          </figure>
+
+          <div class="certificates-content">
+            <div class="certificates-meta">
+              <p class="certificates-category">design</p>
+              <span class="dot"></span>
+              <time datetime="2025-04-23">april 23, 2025</time>
+            </div>
+
+            <h3 class="h3 certificates-item-title" data-certificates-title>problem solving</h3>
+
+            <p class="certificates-text" data-certificates-text>
+              Every problem is an opportunity to improve and understand different algorithms and data structures in depth
+            </p>
+          </div>
+        </a>
+      </li>
+
+    </ul>
+
+  </section>
+
+</article>
+
+
+<!-- CERTIFICATES MODAL -->
+<div class="modal-container" data-certificates-modal>
+  <div class="overlay" data-certificates-overlay></div>
+
+  <div class="modal">
+    <button class="modal-close-btn" data-certificates-close>✖</button>
+    <img src="" alt="" data-certificates-preview>
+    <h4 data-certificates-preview-title></h4>
+    <p data-certificates-preview-text></p>
+  </div>
+</div>
+
+
+
+
+      <!--
+        - #CONTACT
+      -->
+
+      <article class="contact" data-page="contact">
+
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+         <section class="mapbox" data-mapbox>
+  <figure>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11969.590023289484!2d81.06195320782749!3d26.885069147477587!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399be209f58895a1%3A0x8328acaa3eddd4f!2sBabu%20Banarasi%20Das%20University!5e0!3m2!1sen!2sin!4v1755444057099!5m2!1sen!2sin"
+      width="400"
+      height="300"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </figure>
+</section>
+
+
+        <section class="contact-form">
+
+          <h3 class="h3 form-title">Contact Form</h3>
+
+          <form action="#" class="form" data-form>
+
+            <div class="input-wrapper">
+              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
+
+              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+            </div>
+
+            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
+
+            <button class="form-btn" type="submit" disabled data-form-btn>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Send Message</span>
+            </button>
+
+          </form>
+
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+
+
+
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
